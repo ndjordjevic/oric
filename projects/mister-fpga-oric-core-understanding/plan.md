@@ -1,5 +1,18 @@
 # Plan — understand the MiSTer Oric core
 
+> **Paused (2026-11-30) after Phase 3.** We continue Phase 4 in step with
+> [`../6502-gate-by-gate/`](../6502-gate-by-gate/plan.md): after each Gate by Gate phase, do the
+> matching Oric chip below. Gate by Gate builds each part from scratch, so the Oric file is easier
+> to read after it.
+>
+> | After Gate by Gate… | …do here (Phase 4) |
+> |---|---|
+> | Phase 1 — gates and memory (ch. 1–3) | `spram.v`, `rom/` |
+> | Phase 2 — video (ch. 4–6) | `ula.vhd` |
+> | Phase 3 — the CPU (ch. 7–16) | `T65.vhd`, then `m6522.vhd` |
+> | Phase 4 — the computer (ch. 17–23) | `keyboard.sv`, `joystick.sv` |
+> | Any time (no Gate by Gate match) | `psg.v`, cassette files |
+
 ## Goal
 
 When you open the core repo, you know:
