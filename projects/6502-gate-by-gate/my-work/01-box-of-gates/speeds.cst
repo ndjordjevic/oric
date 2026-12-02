@@ -1,0 +1,7 @@
+// Go further 3: the 27 MHz clock, the first button and the first LED.
+IO_LOC  "clk" 4;
+IO_PORT "clk" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+IO_LOC  "btn1" 88;
+IO_PORT "btn1" IO_TYPE=LVCMOS33;
+IO_LOC  "led" 15;
+IO_PORT "led" DRIVE=8 IO_TYPE=LVCMOS33;

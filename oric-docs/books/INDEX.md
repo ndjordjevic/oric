@@ -4,11 +4,11 @@ One `.md` file per book, each with title, author, year, source path, and extract
 
 Source library: `~/pCloudDrive/iCloud-Migration/Programming/Retro/` (`FPGA/`, `Oric/`, and — for `6502-hardware/` — `Apple II/`, `C64/`, `Hardware/`, `Electornics/`).
 
-**Total: 44 books** — 5 FPGA/HDL + 30 Oric + 9 general 6502/hardware background.
+**Total: 45 books** — 6 FPGA/HDL + 30 Oric + 9 general 6502/hardware background.
 
 ---
 
-## `fpga-hdl/` — FPGA / HDL learning (for reading the MiSTer Oric core) (5)
+## `fpga-hdl/` — FPGA / HDL learning (for reading the MiSTer Oric core) (6)
 
 The core is mixed VHDL + Verilog/SystemVerilog. These cover both languages plus the digital-design fundamentals.
 
@@ -17,6 +17,7 @@ The core is mixed VHDL + Verilog/SystemVerilog. These cover both languages plus 
 - [`verilog-hdl-a-guide-to-digital-design-and-synthesis-palnitkar-1996.md`](fpga-hdl/verilog-hdl-a-guide-to-digital-design-and-synthesis-palnitkar-1996.md) — Verilog HDL: A Guide to Digital Design and Synthesis — Samir Palnitkar (SunSoft, 1996)
 - [`fpga-prototyping-by-verilog-examples-chu-2008.md`](fpga-hdl/fpga-prototyping-by-verilog-examples-chu-2008.md) — FPGA Prototyping by Verilog Examples — Pong P. Chu (Wiley, 2008)
 - [`digital-design-with-an-introduction-to-the-verilog-hdl-mano-2013.md`](fpga-hdl/digital-design-with-an-introduction-to-the-verilog-hdl-mano-2013.md) — Digital Design, 5th Ed. — Mano & Ciletti (Pearson, 2013)
+- [`our-own-6502-gate-by-gate-vol1-robert-2026.md`](fpga-hdl/our-own-6502-gate-by-gate-vol1-robert-2026.md) — Our Own 6502, Gate by Gate. Vol. 1: The Machine — Yves Robert (2026) — *builds a 6502 and a whole computer in Verilog on a Tang Nano 20K; book of `projects/6502-gate-by-gate/`*
 
 ---
 

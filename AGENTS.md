@@ -3,7 +3,7 @@
 Personal mono-repo for learning about the Oric retro computer:
 
 - `oric-docs/oric-llm-wiki/wiki/` — knowledge base of ingested sources (the LLM wiki)
-- `oric-docs/books/INDEX.md` — TOC indexes of 44 books (30 Oric, 9 6502/hardware, 5 FPGA/HDL); consult it to find which book covers a topic
+- `oric-docs/books/INDEX.md` — TOC indexes of 45 books (30 Oric, 9 6502/hardware, 6 FPGA/HDL); consult it to find which book covers a topic
 - `oric-docs/RESOURCES.md` — curated links: Oric hardware, software, community, FPGA/HDL
 - `projects/` — hands-on learning projects (e.g. `mister-fpga-oric-core-understanding/`, `build-journey/`)
 

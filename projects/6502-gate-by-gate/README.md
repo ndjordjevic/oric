@@ -33,6 +33,7 @@ upstream/     ← clone of yvesrob/6502-gate-by-gate (not in git, never edit)
 | Series page | https://yvesrobert.com/6502 |
 | Code (MIT) | https://github.com/yvesrob/6502-gate-by-gate |
 | Book, Vol. 1 (622 pages, PDF/EPUB) | https://payhip.com/b/9RyvQ — paperback: https://www.amazon.com/dp/B0HNTL1HGG |
+| Book — your copy | `~/pCloudDrive/iCloud-Migration/Programming/Retro/FPGA/Our-Own-6502-Gate-by-Gate-Vol1-*.pdf`; TOC: [`oric-docs/books/fpga-hdl/our-own-6502-gate-by-gate-vol1-robert-2026.md`](../../oric-docs/books/fpga-hdl/our-own-6502-gate-by-gate-vol1-robert-2026.md) |
 | Board: Sipeed Tang Nano 20K | https://wiki.sipeed.com/hardware/en/tang/tang-nano-20k/nano-20k.html |
 | Tools: OSS CAD Suite | https://github.com/YosysHQ/oss-cad-suite-build/releases/latest |
 
